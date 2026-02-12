@@ -1,0 +1,15 @@
+# Shared
+.idea/
+**/.DS_Store
+
+# .NET
+.vs/
+*.suo
+*.user
+obj/
+bin/
+packages/
+**/Properties/launchSettings.json
+**/Properties/*.p12
+
+# Local

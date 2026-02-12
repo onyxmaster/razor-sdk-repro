@@ -1,0 +1,22 @@
+﻿<Project Sdk="MSBuild.SDK.SystemWeb/4.0.106">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <OutputType>Library</OutputType>
+    <OutputPath>bin</OutputPath>
+    <MicrosoftNetCompilersToolset_Version>5.0.0</MicrosoftNetCompilersToolset_Version>
+    <MicrosoftCodeDomProvidersDotNetCompilerPlatform_Version>4.1.0</MicrosoftCodeDomProvidersDotNetCompilerPlatform_Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="index.cshtml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AdditionalFiles Include="index.cshtml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Web.config" />
+  </ItemGroup>
+</Project>
